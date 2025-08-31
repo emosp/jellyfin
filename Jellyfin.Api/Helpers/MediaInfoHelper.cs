@@ -96,7 +96,7 @@ public class MediaInfoHelper
         if (string.IsNullOrWhiteSpace(liveStreamId))
         {
             // TODO (moved from MediaBrowser.Api) handle supportedLiveMediaTypes?
-            var mediaSourcesList = await _mediaSourceManager.GetPlaybackMediaSources(item, user, true, true, CancellationToken.None).ConfigureAwait(false);
+            var mediaSourcesList = await _mediaSourceManager.GetPlaybackMediaSources(item, user, false, true, CancellationToken.None).ConfigureAwait(false);
 
             if (string.IsNullOrWhiteSpace(mediaSourceId))
             {
